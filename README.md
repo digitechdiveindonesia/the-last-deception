@@ -27,7 +27,13 @@ sebagai mekanik game (Elias menolak chip, diburu scanner).
 
 - Desktop: WASD + mouse pointer-lock, Shift sprint, Space lompat, klik tembak,
   klik kanan ADS, R reload, E interaksi
-- HP: joystick + tombol TEMBAK dan tombol aksi
+- HP: joystick + tombol TEMBAK dan tombol aksi. Upgrade kontrol HP
+  (18 Desember 2026): joystick floating muncul di titik jempol kiri
+  menyentuh (area 45% kiri layar) dengan deadzone 0,12 biar nggak drift,
+  dorong joystick penuh ke depan = sprint (pakai stamina yang sama dengan
+  Shift di desktop), dan semua tombol aksi anti-nyangkut (touchcancel
+  ditangani, tembakan nggak nyala terus kalau sentuhan kepotong
+  gesture/notifikasi)
 - HUD: objektif, kompas, penanda jarak, status CHIP: NONE — UNREGISTERED,
   HP regenerasi, suara synth WebAudio
 
