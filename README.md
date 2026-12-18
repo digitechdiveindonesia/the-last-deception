@@ -68,3 +68,7 @@ Game ini bisa dilanjutkan dari akun Muse mana pun yang terhubung ke GitHub
 Ferry (`digitechdiveindonesia`): edit `index.html`, push ke `main`, Vercel
 deploy production otomatis ke alamat yang sama. Space Muse asal:
 `the-last-deception-the-awakening` (belum dibagikan publik).
+
+Deploy pertama: 18 Desember 2026, project Vercel `the-last-deception`
+(`prj_kwbUjfMM6Edt23XSSBvYZyTJPPbW`) terhubung ke repo ini, production
+https://the-last-deception.vercel.app dari commit game pertama di `main`.
